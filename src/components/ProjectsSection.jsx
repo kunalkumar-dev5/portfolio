@@ -24,7 +24,7 @@ const projects = [
         id: 1,
         title: " Healthcare Management Platform",
         description: "Prescripto is a full-stack doctor appointment booking and healthcare management platform built on the MERN Stack (MongoDB, Express.js, React, Node.js). It provides an end-to-end solution for patients, doctors, and clinic administrators with features like slot booking, doctor availability tracking, profile management, and online payment processing via Razorpay.",
-        Image: "/header_img.png",
+        Image: "/project1.png",
         tags: ["React", "Express.js", "MongoDB", "Node.js"],
         demoURL: "#",
         githubURL: "https://github.com/kunalkumar-dev5/Prescripto",
@@ -32,10 +32,10 @@ const projects = [
     {
         id: 2,
         title: "Movie-Ticket-Booking",
-        description: "CinePass — A modern, responsive movie ticket reservation platform built with React 19, Tailwind CSS v4, and Clerk Auth, featuring real-time showtime scheduling, interactive seat selection, trailer streaming, and seamless booking management.",
+        description: "QuickShow — Full-Stack Movie Ticket Booking Platform A production-deployed MERN movie ticket reservation platform featuring live TMDB catalog integration, interactive real-time seat selection, Clerk role-based Admin Dashboard, Razorpay payment link checkout with webhook verification, and event-driven email automation via Inngest & Nodemailer.",
         Image: "/project2.png",
         tags: ["React", "MongoDB", "Node.js", "Clerk"],
-        demoURL: "#",
+        demoURL: "https://movie-ticket-booking-oqa8.vercel.app/",
         githubURL: "https://github.com/kunalkumar-dev5/Movie-Ticket-Booking",
     },
     {
